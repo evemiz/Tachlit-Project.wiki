@@ -1,5 +1,5 @@
 # Use case diagram
-<img width="546" alt="uml_updated" src="https://github.com/evemiz/Project-Group10/assets/169158513/de757dce-3cf0-475c-bb48-611e8f09c14a">
+![PHOTO-2024-06-14-13-40-33](https://github.com/evemiz/Tachlit-Project/assets/151827626/cf400f1d-b502-4151-95b8-6233ea256b55)
 
 
 # Requirements
