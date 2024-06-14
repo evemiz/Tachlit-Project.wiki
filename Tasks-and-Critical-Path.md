@@ -13,5 +13,6 @@
 
 
 # Critical Path
-<img width="788" alt="Critical path updated" src="https://github.com/evemiz/Project-Group10/assets/169158513/1f3bb2cc-8828-49b6-bf01-61321d702f55">
+
+![PHOTO-2024-06-14-13-40-34](https://github.com/evemiz/Tachlit-Project/assets/151827626/1d1f359e-a1f5-4367-a25f-94036a5f9164)
 
