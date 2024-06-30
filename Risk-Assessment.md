@@ -1,5 +1,5 @@
-| Risk | Impact | Likelihood | Mitigation Strategy |
-|------|--------|------------|---------------------|
+| Risk ID | Risk Description | Impact | Likelihood | Mitigation Strategy |
+|------|----|----|------------|---------------------|
 | R1   | Working with an unfamiliar environment can cause development delays and reduce the product's quality | Medium | High | We will spend a lot of time learning the tools needed and pick up the phase in order to deliver a good product on time |
 | R2   | Delay in schedule | High   | High | We schedule meetings twice a week, so progress can be measured |
 | R3   | Sms message cost Money | High   | High  |Ask the costumer what they want to do |
